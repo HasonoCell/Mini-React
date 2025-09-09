@@ -211,7 +211,7 @@ function updateFunctionComponent(fiber: Fiber): void {
 
 function useState<T>(initial: T): [T, (action: SetStateAction<T>) => void] {
   const oldHook: Hook | undefined = wipFiber?.alternate?.hooks?.[hookIndex];
-  
+
   const hook: Hook = {
     state: oldHook ? oldHook.state : initial,
     queue: [],
